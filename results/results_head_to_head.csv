@@ -1,0 +1,4 @@
+Dataset,Average difference,Quantum better,Tie,RBF better
+Moons,-0.02166666666666666,2,6,12
+Circles,-0.019999999999999997,1,10,9
+Wine,-0.0030303030303030333,4,9,7
